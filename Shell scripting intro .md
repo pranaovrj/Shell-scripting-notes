@@ -98,16 +98,7 @@ It tells Linux which interpreter to use when executing the script directly.
 
 Without it, Linux may use another shell or interpreter, depending on how the script is executed.
 
-## 6. Important Commands
-
-| Command | Purpose |
-|---|---|
-| `echo $SHELL` | Check current login shell |
-| `nano hello.sh` | Create a script |
-| `chmod +x hello.sh` | Give execute permission |
-| `./hello.sh` | Execute the script |
-
-## 7. Key Takeaways
+## 6. Key Takeaways
 
 - Shell scripting automates repetitive tasks.
 - Shell scripts contain Linux commands.
